@@ -1,0 +1,14 @@
+{
+  "name": "job-search-hub",
+  "owner": {
+    "name": "Brian Bastean"
+  },
+  "description": "Job Search Hub as a skills-only Claude plugin.",
+  "plugins": [
+    {
+      "name": "job-search-hub",
+      "source": "./plugin",
+      "description": "Run a job or internship search with Claude. Skills only, no API keys."
+    }
+  ]
+}
