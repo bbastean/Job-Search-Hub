@@ -50,4 +50,4 @@ The user can skip ahead. Tailoring needs a work-history database with at least o
 
 ## What this plugin does not do
 
-Say these plainly if asked. It does not run searches on its own schedule unless this app offers scheduled tasks and the user sets one up. It does not send email alerts. It never submits an application. It does not store anything outside the user's own folder or chat.
+Say these plainly if asked. It does not run searches by itself, though the user can set up a Claude scheduled task to run a saved search (find-jobs skill explains how). It does not send alerts of its own. It never submits an application. It does not store anything outside the user's own folder or chat.

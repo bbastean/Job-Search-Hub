@@ -47,7 +47,24 @@ A saved search holds the user's criteria so the same search can be repeated. Ask
 
 Store searches in `searches.json` under `searches`, each with an id, `lastRun` and `lastCount`.
 
-Cadence is a reminder, not a timer. This plugin cannot run on its own. If this app offers scheduled tasks, offer once to set one up for the search. Otherwise, when the user opens a session and a search is past due, mention it and offer to run it.
+Cadence is a reminder, not a timer. The plugin cannot run on its own. When the user opens a session and a search is past due, mention it and offer to run it.
+
+### Running on a schedule
+
+Claude's scheduled tasks (paid plans) can run this skill on a timer. After saving a search with a cadence other than manual, offer once to set one up. If a scheduling tool is available in this session, create the task with it. If not, give the user the steps: click Scheduled in the sidebar, then New task, paste the prompt, and choose the frequency.
+
+Explain the one choice they have to make:
+
+- **With the job-search folder picked for the task**, the run can read `searches.json`, skip postings already seen, and update the tracker. It runs only while their computer is awake and the Claude desktop app is open.
+- **With no folder**, the run happens in the cloud even when the computer is off, but it cannot see their files. The prompt must carry the criteria and a short summary of the candidate's background, and it may list a posting twice across runs.
+
+Write the task prompt for them from the saved search, filled in, so they only have to paste it. Tell the task to end with a short report and a table of the best new postings, and to say so in one line when nothing new was found.
+
+Do not promise a push, email or desktop notification when a run finishes, and do not say the task will run inside a Project. Neither is documented. Results appear in the Scheduled list.
+
+### When running as a scheduled task
+
+Nobody is present to answer questions. Do not ask any. Run the due searches (or the criteria given in the prompt), score the new postings, save results if a folder is available, and report. Never save a posting as an application, change a status, or send anything on the user's behalf during a scheduled run unless the task prompt explicitly says to.
 
 ## Run a search
 

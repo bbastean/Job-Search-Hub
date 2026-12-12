@@ -68,13 +68,65 @@ A good first session:
 4. "Set up a saved search for <titles> in <city> or remote, and run it."
 5. Pick a posting: "Save this one and tailor my resume and cover letter."
 
+## Automated searches
+
+Claude can run a saved search for you on a schedule. This uses Claude's own scheduled tasks, which are available on all paid plans, Pro included, and which can use installed plugins and skills. The plugin adds nothing of its own here, so there is still nothing to host or maintain.
+
+### Set one up
+
+1. Install the plugin and create at least one saved search ("set up a saved search for ...").
+2. In Claude, click **Scheduled** in the left sidebar, then **New task**. Or describe it in a chat ("Every weekday at 8 AM, ...") and click **Schedule**.
+3. Paste one of the prompts below, fill in the brackets, and pick how often: hourly, daily, weekly or on weekdays. Daily or weekly is plenty for job postings.
+
+**If your job-search folder is on your computer, pick that folder for the task.** The run can then read your saved searches, skip postings you have already seen, and update your tracker. The trade-off: a task with a folder runs only while your computer is awake and the Claude desktop app is open.
+
+```
+Use the Job Search Hub find-jobs skill for [candidate name].
+Run every saved search that is due. Score the new postings against the work history.
+Save the results to searches.json and update the Search results sheet in the tracker.
+Then give me a short report: how many new postings, and a table of the ones scoring
+70 or higher (title, company, location, pay, score, why, link).
+If nothing new was found, say so in one line.
+Do not save any posting as an application and do not change any application's status.
+```
+
+**If you want it to run while your computer is off, do not pick a folder.** The task then runs in the cloud. It cannot see the files on your computer, so put the search criteria in the prompt itself:
+
+```
+Use the Job Search Hub find-jobs skill to search the web for job postings.
+Titles: [up to 4 titles]
+Location: [city, state], [on-site or hybrid / remote only / both]
+Type: [full-time / internship / any]
+Minimum pay: [amount per year or hour, or none]
+Must mention: [words, or none]
+Exclude: [words or companies, or none]
+Posted within: [7] days
+My background in brief: [3 to 5 lines: current role, years of experience, strongest skills, degree]
+Give me a table of what you find (title, company, location, pay, posted date, a 0 to 100
+fit score, one line on why, link), best fit first. Only list postings you opened and
+confirmed are still open. If nothing fits, say so in one line.
+```
+
+A cloud run has no memory of earlier runs, so it may show a posting again. When one looks good, open your job-search folder in Claude and say "save this posting" with the link.
+
+### Seeing the results
+
+Each run is saved as its own session under **Scheduled**, and you can open it when it is ready.
+
+Two things are not confirmed in Claude's documentation as of December 2026, so do not count on them until you have tried them:
+
+- **Notifications.** The help page does not say whether a finished run sends a push, email or desktop notification. Plan on checking the Scheduled list. If you connect an email or chat tool to Claude, you can add "then send me the report by email" to the prompt, but a connector set to ask for approval each time will make the run wait for you.
+- **Projects.** The help page does not say whether a scheduled task can be created inside a Project or can read a Project's files. The steps above do not depend on Projects.
+
+Source: [Schedule recurring tasks in Claude Cowork](https://support.claude.com/en/articles/13854387-schedule-recurring-tasks-in-claude-cowork).
+
 ## What is different from the desktop app
 
 | Desktop app | This plugin |
 |---|---|
 | JSearch or Adzuna job listings (API keys) | Claude's web search. No keys. It finds fewer postings per run and cannot read some job boards in full |
-| Searches run on a timer while the app is open | Searches run when you ask. A scheduled task can run one if your Claude app offers scheduling |
-| Desktop notifications and email alerts | None. Ask "what's due" |
+| Searches run on a timer while the app is open | Searches run when you ask, or on a schedule you set up as a Claude scheduled task (see Automated searches) |
+| Desktop notifications and email alerts | No alerts from the plugin itself. Scheduled runs show up in Claude under Scheduled. Ask "what's due" for follow-ups |
 | Questions read aloud by the app | Use voice mode or dictation in the Claude app |
 | App screens and buttons | Conversation |
 | candidate.json, applications.json | work-history.json, one application.json per application folder. The work-history shape is the same, so a profile can be copied across |
