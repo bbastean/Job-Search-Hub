@@ -43,8 +43,6 @@ The skills then load in chat, in Cowork and in Claude Code.
 
 ### From GitHub
 
-This works when you have access to the repository. While the repository is private, that means the owner and invited collaborators only.
-
 In the Claude desktop app: **Customize** > **Plugins** > **Add** > **Add marketplace** > **Add from a repository**, enter `bbastean/Job-Search-Hub`, then install Job Search Hub from the list.
 
 In Claude Code:
