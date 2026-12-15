@@ -6,5 +6,6 @@
     "name": "Brian Bastean"
   },
   "repository": "https://github.com/bbastean/Job-Search-Hub",
+  "license": "MIT",
   "keywords": ["job search", "resume", "cover letter", "interview", "internship"]
 }
