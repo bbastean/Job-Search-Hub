@@ -150,3 +150,9 @@ Each skill carries its own copy of `hub-rules.md` in `references/` so it still w
 To release: bump the version in `plugin.json`, run the build, commit, and share `dist/job-search-hub.zip`.
 
 The prompts and rules were ported from the Job Search Hub desktop app (v5), which stays the reference for behavior.
+
+## License
+
+Created by Brian Bastean, PharmD, RPh, MBA, Founder and Managing Director of Bastean AI Consulting ([bastean.com](https://bastean.com)). Licensed under the Apache License 2.0: you may use, modify and share it, including commercially. Copies and adaptations must keep the license and the attribution in `NOTICE`, and modified files must say they were changed. See [LICENSE](LICENSE) and [NOTICE](NOTICE).
+
+Version 0.2.0 and earlier were released under the MIT License. Copies obtained under those versions keep those terms.

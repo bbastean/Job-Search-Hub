@@ -5,6 +5,7 @@ description: >
   jobs", "search for internships", "run my saved search", "set up a saved
   search", "what job titles should I search for", "score these postings",
   "check for new postings", or save a job posting from a link into Job Search Hub.
+license: Apache-2.0
 metadata:
   version: "0.1.0"
 ---

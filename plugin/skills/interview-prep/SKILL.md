@@ -6,6 +6,7 @@ description: >
   ask", "give me STAR stories for this job", "write a thank-you email",
   "write a follow-up email", or get questions to ask the interviewer for a
   Job Search Hub application.
+license: Apache-2.0
 metadata:
   version: "0.1.0"
 ---

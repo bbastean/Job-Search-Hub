@@ -1,11 +1,11 @@
 {
   "name": "job-search-hub",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "description": "Run a job or internship search with Claude: a STAR work-history database, web job search, tailored resumes and cover letters, application packets, interview prep, mock interviews and an Excel tracker. Skills only. No API keys or setup.",
   "author": {
     "name": "Brian Bastean"
   },
   "repository": "https://github.com/bbastean/Job-Search-Hub",
-  "license": "MIT",
+  "license": "Apache-2.0",
   "keywords": ["job search", "resume", "cover letter", "interview", "internship"]
 }

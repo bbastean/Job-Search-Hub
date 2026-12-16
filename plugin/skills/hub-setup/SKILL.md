@@ -5,6 +5,7 @@ description: >
   "start my job search", "add a candidate", "switch candidate", asks "what can
   Job Search Hub do" or "where am I in my job search", or starts any job-search
   task before a job-search folder and candidate exist.
+license: Apache-2.0
 metadata:
   version: "0.1.0"
 ---
