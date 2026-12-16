@@ -6,6 +6,7 @@ description: >
   interview", "I got rejected", "what's due", "what should I follow up on",
   "add a contact", "rebuild the tracker", or see a summary of their job
   applications in Job Search Hub.
+license: Apache-2.0
 metadata:
   version: "0.1.0"
 ---

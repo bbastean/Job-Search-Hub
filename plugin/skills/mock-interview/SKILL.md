@@ -5,6 +5,7 @@ description: >
   "practice interviewing", "interview me for this job", "act as the hiring
   manager", "practice behavioral questions", or rehearse for an interview
   on a Job Search Hub application.
+license: Apache-2.0
 metadata:
   version: "0.1.0"
 ---

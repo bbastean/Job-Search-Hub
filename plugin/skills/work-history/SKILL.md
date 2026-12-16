@@ -6,6 +6,7 @@ description: >
   "find gaps in my resume", "run a gap analysis", "make a gap questionnaire",
   "add my answers", "update my work history", or add new jobs, achievements,
   education or skills to their Job Search Hub database.
+license: Apache-2.0
 metadata:
   version: "0.1.0"
 ---

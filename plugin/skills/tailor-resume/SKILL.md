@@ -5,6 +5,7 @@ description: >
   "write a cover letter", "analyze this job posting", "how well do I fit
   this job", "score my fit", "customize my resume for this role", or
   "rewrite the resume" or cover letter for a saved application in Job Search Hub.
+license: Apache-2.0
 metadata:
   version: "0.1.0"
 ---

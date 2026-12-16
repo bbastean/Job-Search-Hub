@@ -5,6 +5,7 @@ description: >
   packet", "draft my application answers", "help me fill out this
   application", "fill the application in Chrome", "get ready to apply", or
   answer short-answer questions on an online job application in Job Search Hub.
+license: Apache-2.0
 metadata:
   version: "0.1.0"
 ---
