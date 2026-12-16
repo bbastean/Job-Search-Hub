@@ -1,14 +1,15 @@
 {
   "name": "job-search-hub",
+  "description": "Job Search Hub, a free job and internship search plugin from Bastean AI.",
   "owner": {
-    "name": "Brian Bastean"
+    "name": "Bastean AI",
+    "url": "https://bastean.com"
   },
-  "description": "Job Search Hub as a skills-only Claude plugin.",
   "plugins": [
     {
       "name": "job-search-hub",
       "source": "./plugin",
-      "description": "Run a job or internship search with Claude. Skills only, no API keys."
+      "description": "Run a job or internship search with Claude: work history, job search, tailored resumes and cover letters, interview practice and a tracker. Skills only, no API keys."
     }
   ]
 }

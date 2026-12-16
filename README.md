@@ -2,6 +2,8 @@
 
 A set of Claude skills that runs a job or internship search from start to finish. It is the skills-only version of the Job Search Hub desktop app: the same workflows and rules, with Claude doing the work that the app did with its own code and API keys.
 
+It is free and open source under the Apache License 2.0, from [Bastean AI](https://bastean.com).
+
 There is nothing to configure. No API keys, no Node, no server, no hosting. It uses what Claude already has: web search, file reading, and Word, PDF and Excel output.
 
 ## What it does
@@ -27,30 +29,13 @@ One install can serve several candidates. Each gets their own folder.
 - It never records protected or private details.
 - Documents for employers contain no em dashes.
 
-The full text is in `plugin/shared/hub-rules.md`.
+The full text is in [plugin/shared/hub-rules.md](plugin/shared/hub-rules.md).
 
-## Install
+## Get it
 
-You need a Claude plan that includes plugins (Pro, Max, Team or Enterprise).
+Job Search Hub is a plugin for the Claude desktop app, Cowork and Claude Code. You need a Claude plan that includes plugins (Pro, Max, Team or Enterprise).
 
-### From the zip file (easiest)
-
-1. Get `job-search-hub.zip` from the person who shared this with you.
-2. In the Claude desktop app, open **Customize**, then **Plugins**.
-3. Choose **Add**, then **Upload plugin**, and pick the zip file.
-
-The skills then load in chat, in Cowork and in Claude Code.
-
-### From GitHub
-
-In the Claude desktop app: **Customize** > **Plugins** > **Add** > **Add marketplace** > **Add from a repository**, enter `bbastean/Job-Search-Hub`, then install Job Search Hub from the list.
-
-In Claude Code:
-
-```
-claude plugin marketplace add bbastean/Job-Search-Hub
-claude plugin install job-search-hub@job-search-hub
-```
+The setup steps are in the notes of the [latest release](https://github.com/bbastean/job-search-hub/releases/latest), and each release has `job-search-hub.zip` attached for uploading in the Claude desktop app under Customize, then Plugins.
 
 ## Using it
 
@@ -133,21 +118,11 @@ Results vary more than in the app, because Claude follows written instructions h
 
 ## Your data
 
-Everything stays in the folder you choose or in your own Claude chats. The plugin has no server and sends nothing anywhere on its own. Your conversations with Claude are covered by your Claude plan's privacy terms.
+Everything stays in the folder you choose or in your own Claude chats. The plugin has no server and sends nothing anywhere on its own. Your conversations with Claude are covered by your Claude plan's privacy terms. See the [privacy policy](PRIVACY.md).
 
 ## For maintainers
 
-```
-.claude-plugin/marketplace.json   lets Claude install from this repo
-plugin/.claude-plugin/plugin.json plugin manifest (bump "version" on each release)
-plugin/shared/hub-rules.md        the rules and file layout, single source
-plugin/skills/<name>/SKILL.md     one skill per workflow
-tools/build.sh                    copies hub-rules.md into each skill and builds dist/job-search-hub.zip
-```
-
-Each skill carries its own copy of `hub-rules.md` in `references/` so it still works when installed alone. Edit the copy in `plugin/shared/`, then run `sh tools/build.sh`. Do not edit the copies.
-
-To release: bump the version in `plugin.json`, run the build, commit, and share `dist/job-search-hub.zip`.
+The file layout, how to change the shared rules, and the release steps are in [docs/maintaining.md](docs/maintaining.md). Changes are listed in [CHANGELOG.md](CHANGELOG.md).
 
 The prompts and rules were ported from the Job Search Hub desktop app (v5), which stays the reference for behavior.
 
