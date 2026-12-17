@@ -35,6 +35,8 @@ The full text is in [plugin/shared/hub-rules.md](plugin/shared/hub-rules.md).
 
 Job Search Hub is a plugin for the Claude desktop app, Cowork and Claude Code. You need a Claude plan that includes plugins (Pro, Max, Team or Enterprise).
 
+It is listed in [Claude's plugin directory](https://claude.ai/customize/plugins/id/fe0b11f9-3831-455d-966f-ce2cd6168d2a%40anthropic-plugin-directory?via=directory).
+
 The setup steps are in the notes of the [latest release](https://github.com/bbastean/job-search-hub/releases/latest), and each release has `job-search-hub.zip` attached for uploading in the Claude desktop app under Customize, then Plugins.
 
 ## Using it
