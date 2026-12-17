@@ -1,6 +1,6 @@
 # Privacy policy
 
-Last updated: 16 December 2026
+Last updated: 17 December 2026
 
 Job Search Hub is a free, open-source plugin published by Bastean AI. This page explains what the plugin does with information. It applies to the plugin as published in this repository.
 
@@ -33,7 +33,7 @@ The skills are written to:
 
 ## Children
 
-Job Search Hub is meant for adults. A candidate under 18 should use it with a parent or guardian, who runs it for them.
+Job Search Hub is meant for adults and is not intended for anyone under 18.
 
 ## Changes
 
