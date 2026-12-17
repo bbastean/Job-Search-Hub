@@ -1,11 +1,26 @@
 {
   "name": "job-search-hub",
-  "version": "0.2.1",
-  "description": "Run a job or internship search with Claude: a STAR work-history database, web job search, tailored resumes and cover letters, application packets, interview prep, mock interviews and an Excel tracker. Skills only. No API keys or setup.",
+  "displayName": "Job Search Hub",
+  "version": "0.3.0",
+  "description": "Run a job or internship search with Claude: a STAR work-history database, web job search, tailored resumes and cover letters, application packets, interview prep, mock interviews and an Excel tracker. Eight skills, no API keys or setup.",
   "author": {
-    "name": "Brian Bastean"
+    "name": "Bastean AI",
+    "url": "https://bastean.com"
   },
-  "repository": "https://github.com/bbastean/Job-Search-Hub",
+  "homepage": "https://github.com/bbastean/job-search-hub",
+  "repository": "https://github.com/bbastean/job-search-hub",
+  "supportUrl": "https://github.com/bbastean/job-search-hub/issues",
+  "documentationUrl": "https://github.com/bbastean/job-search-hub#readme",
+  "privacyPolicyUrl": "https://github.com/bbastean/job-search-hub/blob/main/PRIVACY.md",
   "license": "Apache-2.0",
-  "keywords": ["job search", "resume", "cover letter", "interview", "internship"]
+  "icon": "./.claude-plugin/icon.png",
+  "keywords": [
+    "job search",
+    "resume",
+    "cover letter",
+    "interview",
+    "internship",
+    "career",
+    "job tracker"
+  ]
 }
